@@ -1,8 +1,8 @@
-<img src="./suraj-stack-2x.png" width="100%" alt="Suraj’s avatar surrounded by developer tools and circuit traces">
-
 <p align="center">
 <img src="./Frame.png" width="1200"  /><img src="./header.gif" width="1200"  />
 </p>
+
+<img src="./suraj-stack-2x.png" width="100%" alt="Suraj’s avatar surrounded by developer tools and circuit traces">
 
 <table width="100%">
   <thead><tr><th width="190" align="left">Property</th><th width="1000" align="left">Data</th></tr></thead>
