@@ -11,6 +11,8 @@
         <img height="28" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white">
         <img height="28" alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&amp;logo=cplusplus&amp;logoColor=white">
         <img height="28" alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=flat">
+        <img height="28" alt="Rust" src="https://img.shields.io/badge/Rust-934126?style=flat&amp;logo=rust&amp;logoColor=white">
+        <img height="28" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-826800?style=flat&amp;logo=javascript&amp;logoColor=white">
       </td>
     </tr>
     <tr>
@@ -18,9 +20,8 @@
       <td>
         <img height="28" alt="Machine Learning" src="https://img.shields.io/badge/Machine_Learning-08795E?style=flat">
         <img height="28" alt="Deep Learning" src="https://img.shields.io/badge/Deep_Learning-6941A5?style=flat">
-        <img height="28" alt="NLP" src="https://img.shields.io/badge/NLP-2457A5?style=flat">
-        <img height="28" alt="LLM Engineering" src="https://img.shields.io/badge/LLM_Engineering-973864?style=flat">
-        <img height="28" alt="Model Optimization" src="https://img.shields.io/badge/Model_Optimization-855323?style=flat">
+        <img height="28" alt="Systems Programming" src="https://img.shields.io/badge/Systems_Programming-2457A5?style=flat">
+        <img height="28" alt="Backend" src="https://img.shields.io/badge/Backend-973864?style=flat">
       </td>
     </tr>
     <tr>
