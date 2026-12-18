@@ -7,14 +7,14 @@
     <td width="600" valign="top">
       <h3><code>$ whoami</code></h3>
       <strong>Suraj Kumar Singh</strong><br>
-      Backend · Systems Programming · Machine Learning<br>
-      <a href="https://surajsingh.is-a.dev/">surajsingh.is-a.dev</a>
+      Electronics and Telecommunication Engineering<br>
+      Army Institute of Technology, Pune
     </td>
     <td width="600" valign="top">
       <h3><code>$ currently</code></h3>
-      Exploring Rust and systems programming<br>
-      Building developer tools<br>
-      Contributing to open source
+      Building tools for code review in Python<br>
+      Exploring systems programming with Rust<br>
+      Teaching Git and GitHub at AIT’s Open Source Software Club
     </td>
   </tr>
 </table>
@@ -24,29 +24,38 @@
 <table width="100%">
   <tr>
     <td width="600" valign="top">
-      <p><strong><a href="https://github.com/tamnisan/PR-Review">PR-Review</a></strong></p>
-      <p>Turns recurring GitHub review comments into reusable rules for coding agents.</p>
-      <code>Python</code> <code>Ollama</code>
+      <p><strong><a href="https://github.com/tamnisan/PR-Review">PR-Review · PRMiner</a></strong></p>
+      <p>I built a tool that turns recurring GitHub review comments into rules a coding agent can apply to new pull requests.</p>
+      <code>Python</code> <code>HDBSCAN</code> · <a href="https://github.com/tamnisan/PR-Review/blob/main/examples/demo/skills/request-timeout/SKILL.md">Example rule</a>
     </td>
     <td width="600" valign="top">
       <p><strong><a href="https://github.com/tamnisan/rusting-with-rust">Rusting with Rust</a></strong></p>
-      <p>Learning Rust through small programs, including a number guessing game.</p>
-      <code>Rust</code> <code>Cargo</code>
+      <p>I’m learning Rust by building small programs. My guessing game uses pattern matching to handle invalid input and compare guesses.</p>
+      <code>Rust</code> <code>Cargo</code> · <a href="https://github.com/tamnisan/rusting-with-rust/blob/main/guessing_game/src/main.rs">Game loop</a>
     </td>
   </tr>
   <tr>
     <td width="600" valign="top">
       <p><strong><a href="https://github.com/tamnisan/ecom-backend">E-Commerce Backend</a></strong></p>
-      <p>Handles product listings, orders and wallet balances with role-based access.</p>
-      <code>FastAPI</code> <code>PostgreSQL</code>
+      <p>The checkout API checks the wallet balance, creates an order and updates inventory in one database transaction.</p>
+      <code>FastAPI</code> <code>PostgreSQL</code> · <a href="https://github.com/tamnisan/ecom-backend/blob/main/app/routers/order.py">Order handler</a>
     </td>
     <td width="600" valign="top">
       <p><strong><a href="https://github.com/tamnisan/social-media-app-backend">Social Media Backend</a></strong></p>
-      <p>Lets users sign in, publish posts and vote on posts through a REST API.</p>
-      <code>FastAPI</code> <code>JWT</code>
+      <p>Users can publish posts and vote. The API checks for duplicate votes and lets people withdraw an earlier vote.</p>
+      <code>FastAPI</code> <code>JWT</code> · <a href="https://github.com/tamnisan/social-media-app-backend/blob/main/app/routers/vote.py">Vote handler</a>
     </td>
   </tr>
 </table>
+
+### `$ community`
+
+As Joint Secretary of the Open Source Software Club at AIT Pune, I’ve taught Git, GitHub and web fundamentals to more than 400 first-year students. I also helped organize INNERVE X and built the [event timeline for INNERVE 11](https://github.com/aitoss/innerve11/pull/9).
+
+### `$ publications`
+
+[**Tesla Coil-Based Wireless Power Transfer: Design, Performance, and Future Directions**](https://doi.org/10.24042/ijecs.v6i1.29522)  
+I co-authored this literature review on wireless power transfer. *International Journal of Electronics and Communications Systems*, 6(1), 111–119 (2026).
 
 ### `$ stack`
 
@@ -112,6 +121,10 @@
     </tr>
   </tbody>
 </table>
+
+### `$ activity`
+
+<img width="100%" src="https://raw.githubusercontent.com/tamnisan/tamnisan/profile-activity/activity.svg" alt="Weekly GitHub contributions over the last 12 complete weeks">
 
 ### `$ connect`
 
