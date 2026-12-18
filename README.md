@@ -2,11 +2,64 @@
 <img src="./Frame.png" width="1200"  /><img src="./header.gif" width="1200"  />
 </p>
 
-| Property | Data |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat) |
-| **Focus areas** | ![Machine Learning](https://img.shields.io/badge/Machine_Learning-08795E?style=flat) ![Deep Learning](https://img.shields.io/badge/Deep_Learning-6941A5?style=flat) ![NLP](https://img.shields.io/badge/NLP-2457A5?style=flat) ![LLM Engineering](https://img.shields.io/badge/LLM_Engineering-973864?style=flat) ![Model Optimization](https://img.shields.io/badge/Model_Optimization-855323?style=flat) |
-| **ML & NLP** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-995200?style=flat&logo=scikitlearn&logoColor=white) ![Sentence-Transformers](https://img.shields.io/badge/Sentence--Transformers-405581?style=flat) ![HDBSCAN](https://img.shields.io/badge/HDBSCAN-246656?style=flat) ![vLLM](https://img.shields.io/badge/vLLM-6941A5?style=flat) |
-| **Data analysis** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-265980?style=flat) ![MATLAB](https://img.shields.io/badge/MATLAB-994F15?style=flat) |
-| **Backend & apps** | ![FastAPI](https://img.shields.io/badge/FastAPI-007A70?style=flat&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-BD3040?style=flat&logo=streamlit&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-AA2521?style=flat) |
-| **Tools & CI** | ![Git](https://img.shields.io/badge/Git-C53215?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-146ABD?style=flat&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1856A2?style=flat&logo=githubactions&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-246483?style=flat&logo=pytest&logoColor=white) |
+<table width="100%">
+  <thead><tr><th width="190" align="left">Property</th><th width="1000" align="left">Data</th></tr></thead>
+  <tbody>
+    <tr>
+      <td><strong>Languages</strong></td>
+      <td>
+        <img height="28" alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white">
+        <img height="28" alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&amp;logo=cplusplus&amp;logoColor=white">
+        <img height="28" alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=flat">
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Focus areas</strong></td>
+      <td>
+        <img height="28" alt="Machine Learning" src="https://img.shields.io/badge/Machine_Learning-08795E?style=flat">
+        <img height="28" alt="Deep Learning" src="https://img.shields.io/badge/Deep_Learning-6941A5?style=flat">
+        <img height="28" alt="NLP" src="https://img.shields.io/badge/NLP-2457A5?style=flat">
+        <img height="28" alt="LLM Engineering" src="https://img.shields.io/badge/LLM_Engineering-973864?style=flat">
+        <img height="28" alt="Model Optimization" src="https://img.shields.io/badge/Model_Optimization-855323?style=flat">
+      </td>
+    </tr>
+    <tr>
+      <td><strong>ML &amp; NLP</strong></td>
+      <td>
+        <img height="28" alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-995200?style=flat&amp;logo=scikitlearn&amp;logoColor=white">
+        <img height="28" alt="Sentence-Transformers" src="https://img.shields.io/badge/Sentence--Transformers-405581?style=flat">
+        <img height="28" alt="HDBSCAN" src="https://img.shields.io/badge/HDBSCAN-246656?style=flat">
+        <img height="28" alt="vLLM" src="https://img.shields.io/badge/vLLM-6941A5?style=flat">
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Data analysis</strong></td>
+      <td>
+        <img height="28" alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat&amp;logo=numpy&amp;logoColor=white">
+        <img height="28" alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat&amp;logo=pandas&amp;logoColor=white">
+        <img height="28" alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-265980?style=flat">
+        <img height="28" alt="MATLAB" src="https://img.shields.io/badge/MATLAB-994F15?style=flat">
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Backend &amp; apps</strong></td>
+      <td>
+        <img height="28" alt="FastAPI" src="https://img.shields.io/badge/FastAPI-007A70?style=flat&amp;logo=fastapi&amp;logoColor=white">
+        <img height="28" alt="Streamlit" src="https://img.shields.io/badge/Streamlit-BD3040?style=flat&amp;logo=streamlit&amp;logoColor=white">
+        <img height="28" alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&amp;logo=postgresql&amp;logoColor=white">
+        <img height="28" alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-AA2521?style=flat">
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Tools &amp; CI</strong></td>
+      <td>
+        <img height="28" alt="Git" src="https://img.shields.io/badge/Git-C53215?style=flat&amp;logo=git&amp;logoColor=white">
+        <img height="28" alt="GitHub" src="https://img.shields.io/badge/GitHub-24292F?style=flat&amp;logo=github&amp;logoColor=white">
+        <img height="28" alt="Linux" src="https://img.shields.io/badge/Linux-333333?style=flat&amp;logo=linux&amp;logoColor=white">
+        <img height="28" alt="Docker" src="https://img.shields.io/badge/Docker-146ABD?style=flat&amp;logo=docker&amp;logoColor=white">
+        <img height="28" alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-1856A2?style=flat&amp;logo=githubactions&amp;logoColor=white">
+        <img height="28" alt="pytest" src="https://img.shields.io/badge/pytest-246483?style=flat&amp;logo=pytest&amp;logoColor=white">
+      </td>
+    </tr>
+  </tbody>
+</table>
