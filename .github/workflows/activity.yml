@@ -1,0 +1,74 @@
+name: Weekly profile activity
+on:
+  schedule:
+    - cron: '37 10 * * 0'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/activity.yml'
+permissions:
+  contents: write
+jobs:
+  chart:
+    if: github.repository == 'tamnisan/tamnisan' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Render the last twelve complete weeks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64, datetime as dt, json, math, os, urllib.request
+
+          def github(endpoint, body=None, method=None):
+              payload = None if body is None else json.dumps(body).encode()
+              request = urllib.request.Request('https://api.github.com/' + endpoint, data=payload,
+                  headers={'Authorization':'Bearer ' + os.environ['GH_TOKEN'], 'Content-Type':'application/json'}, method=method)
+              with urllib.request.urlopen(request, timeout=20) as response:
+                  return json.load(response)
+
+          # Query the public profile with the repository's own token. No personal token is needed.
+          query = """{
+            user(login:"tamnisan"){
+              contributionsCollection{
+                contributionCalendar{weeks{contributionDays{date contributionCount}}}
+              }
+            }
+          }"""
+          result = github('graphql', {'query':query})
+          calendar = result['data']['user']['contributionsCollection']['contributionCalendar']
+          # Only compare complete Sunday-to-Saturday weeks.
+          today = dt.datetime.now(dt.timezone.utc).date().isoformat()
+          weeks = [w['contributionDays'] for w in calendar['weeks']
+                   if len(w['contributionDays']) == 7 and w['contributionDays'][-1]['date'] < today][-12:]
+          assert len(weeks) == 12
+          values = [sum(d['contributionCount'] for d in week) for week in weeks]
+          labels = [dt.date.fromisoformat(w[0]['date']).strftime('%d %b') for w in weeks]
+          ceiling = max(5, math.ceil(max(values)/5)*5)
+          points = [(48+i*82, round(155-n*108/ceiling)) for i,n in enumerate(values)]
+          line = ' '.join(f'{x},{y}' for x,y in points)
+          end = dt.date.fromisoformat(weeks[-1][-1]['date']).strftime('%d %b %Y')
+          svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="998" height="200" viewBox="0 0 998 200">',
+                 f'<title>Weekly GitHub contributions for the 12 weeks ending {end}</title>',
+                 '<desc>' + ', '.join(f'{date}: {n}' for date,n in zip(labels,values)) + '</desc>',
+                 '<defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#39d353" stop-opacity=".34"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></linearGradient></defs>',
+                 '<rect width="998" height="200" fill="#0d1117"/>',
+                 '<g font-family="monospace" font-size="16" fill="#c9d1d9">',
+                 f'<text x="24" y="25">Weekly contributions</text><text x="974" y="25" text-anchor="end">12 weeks ending {end}</text>',
+                 '<path d="M48 65H950M48 110H950M48 155H950" stroke="#30363d" stroke-dasharray="3 6"/>',
+                 f'<polygon points="48,155 {line} 950,155" fill="url(#a)"/>',
+                 f'<polyline points="{line}" fill="none" stroke="#3fb950" stroke-width="3" stroke-linejoin="round"/>']
+          for (x,y),n,label in zip(points,values,labels):
+              svg.extend([f'<circle cx="{x}" cy="{y}" r="4" fill="#7ee787"/>',
+                          f'<text x="{x}" y="{y-10}" fill="#dcffe4" text-anchor="middle">{n}</text>',
+                          f'<text x="{x}" y="184" fill="#aab6c4" text-anchor="middle">{label}</text>'])
+          svg.extend(['</g>', '</svg>'])
+          image='\n'.join(svg).encode()
+          print('Weekly totals:',values)
+          path='repos/tamnisan/tamnisan/contents/activity.svg'
+          current=github(path+'?ref=profile-activity')
+          if base64.b64decode(current['content'])!=image:
+              github(path, {'branch':'profile-activity', 'message':'Refresh weekly activity chart',
+                            'sha':current['sha'], 'content':base64.b64encode(image).decode()}, 'PUT')
+          PY
