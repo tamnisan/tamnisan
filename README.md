@@ -2,6 +2,16 @@
 <img src="./Frame.png" width="1200"  /><img src="./header.gif" width="1200"  />
 </p>
 
+<!-- merged-prs:start -->
+## Open source contributions
+
+- 2026-12-18 · [is-a-dev/register#65580](https://github.com/is-a-dev/register/pull/65580) — Register surajsingh.is-a.dev
+- 2026-12-10 · [aitoss/innerve11#12](https://github.com/aitoss/innerve11/pull/12) — fixes
+- 2026-12-09 · [aitoss/innerve11#11](https://github.com/aitoss/innerve11/pull/11) — Final small changes
+- 2026-11-21 · [aitoss/innerve11#9](https://github.com/aitoss/innerve11/pull/9) — Build a lantern-lit vertical descent for the Infinity Castle timeline
+- 2026-11-21 · [aitoss/innerve11#8](https://github.com/aitoss/innerve11/pull/8) — Add background music controls and prevent image dragging
+<!-- merged-prs:end -->
+
 <table width="100%">
   <thead><tr><th width="190" align="left">Property</th><th width="1000" align="left">Data</th></tr></thead>
   <tbody>
