@@ -63,3 +63,5 @@
     </tr>
   </tbody>
 </table>
+
+<img src="./suraj-stack.png" width="1200" alt="Suraj’s pixel avatar surrounded by backend, machine learning and developer tools, with circuit traces on both sides">
