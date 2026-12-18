@@ -48,10 +48,6 @@
   </tr>
 </table>
 
-### `$ community`
-
-As Joint Secretary of the Open Source Software Club at AIT Pune, I’ve taught Git, GitHub and web fundamentals to more than 400 first-year students. I also helped organize INNERVE X and built the [event timeline for INNERVE 11](https://github.com/aitoss/innerve11/pull/9).
-
 ### `$ publications`
 
 [**Tesla Coil-Based Wireless Power Transfer: Design, Performance, and Future Directions**](https://doi.org/10.24042/ijecs.v6i1.29522)  
