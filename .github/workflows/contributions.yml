@@ -1,0 +1,55 @@
+name: Refresh contributions
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/contributions.yml'
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: List public merged pull requests
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, re, urllib.request
+          def api(path, body=None):
+              request = urllib.request.Request('https://api.github.com/' + path,
+                  headers={'Authorization':'Bearer ' + os.environ['GH_TOKEN'], 'Content-Type':'application/json'},
+                  data=json.dumps(body).encode() if body else None, method='PUT' if body else 'GET')
+              with urllib.request.urlopen(request,timeout=30) as response:
+                  return json.load(response)
+
+          # Search public PRs only. Sort by merge time, not the date of the last comment.
+          query='search/issues?q=author:tamnisan+is:pr+is:merged+is:public+-user:tamnisan&sort=updated&order=desc&per_page=100'
+          result=api(query)
+          assert not result['incomplete_results']
+          rows=[]
+          for pr in result['items']:
+              url=pr['html_url']
+              match=re.fullmatch(r'https://github.com/([\w.-]+/[\w.-]+)/pull/(\d+)',url)
+              if not match or match[1].split('/')[0].lower()=='tamnisan': continue
+              title=re.sub(r'([\\`*_{}\[\]()<>#!|@~])',r'\\\1',' '.join(pr['title'].split())[:110])
+              merged=pr['pull_request']['merged_at']
+              rows.append((merged,f"- {merged[:10]} · [{match[1]}#{match[2]}]({url}) — {title}"))
+          if not rows: raise RuntimeError('No results, preserving previous list')
+          start,end='<!-- merged-prs:start -->','<!-- merged-prs:end -->'
+          section='\n'.join([start,'## Open source contributions','',*[r for _,r in sorted(rows, reverse=True)[:5]],end])
+          path='repos/tamnisan/tamnisan/contents/README.md'
+          file=api(path)
+          old=base64.b64decode(file['content']).decode()
+          if start in old:
+              assert old.count(start)==old.count(end)==1
+              new=old[:old.index(start)]+section+old[old.index(end)+len(end):]
+          else:
+              assert '<table' in old and end not in old
+              new=old.replace('<table',section+'\n\n<table',1)
+          if new!=old:
+              api(path,dict(message='Refresh merged open source contributions',sha=file['sha'],content=base64.b64encode(new.encode()).decode()))
+          PY
