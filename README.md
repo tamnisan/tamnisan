@@ -1,3 +1,5 @@
+<img src="./suraj-stack-2x.png" width="100%" alt="Suraj’s avatar surrounded by developer tools and circuit traces">
+
 <p align="center">
 <img src="./Frame.png" width="1200"  /><img src="./header.gif" width="1200"  />
 </p>
@@ -63,5 +65,3 @@
     </tr>
   </tbody>
 </table>
-
-<img src="./suraj-stack.png" width="1200" alt="Suraj’s pixel avatar surrounded by backend, machine learning and developer tools, with circuit traces on both sides">
