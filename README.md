@@ -24,24 +24,24 @@
 <table width="100%">
   <tr>
     <td width="600" valign="top">
-      <p><strong><a href="https://github.com/tamnisan/PR-Review">PR-Review ↗</a></strong></p>
+      <p><strong><a href="https://github.com/tamnisan/PR-Review">PR-Review</a></strong></p>
       <p>Turns recurring GitHub review comments into reusable rules for coding agents.</p>
       <code>Python</code> <code>Ollama</code>
     </td>
     <td width="600" valign="top">
-      <p><strong><a href="https://github.com/tamnisan/rusting-with-rust">Rusting with Rust ↗</a></strong></p>
+      <p><strong><a href="https://github.com/tamnisan/rusting-with-rust">Rusting with Rust</a></strong></p>
       <p>Learning Rust through small programs, including a number guessing game.</p>
       <code>Rust</code> <code>Cargo</code>
     </td>
   </tr>
   <tr>
     <td width="600" valign="top">
-      <p><strong><a href="https://github.com/tamnisan/ecom-backend">E-Commerce Backend ↗</a></strong></p>
+      <p><strong><a href="https://github.com/tamnisan/ecom-backend">E-Commerce Backend</a></strong></p>
       <p>Handles product listings, orders and wallet balances with role-based access.</p>
       <code>FastAPI</code> <code>PostgreSQL</code>
     </td>
     <td width="600" valign="top">
-      <p><strong><a href="https://github.com/tamnisan/social-media-app-backend">Social Media Backend ↗</a></strong></p>
+      <p><strong><a href="https://github.com/tamnisan/social-media-app-backend">Social Media Backend</a></strong></p>
       <p>Lets users sign in, publish posts and vote on posts through a REST API.</p>
       <code>FastAPI</code> <code>JWT</code>
     </td>
