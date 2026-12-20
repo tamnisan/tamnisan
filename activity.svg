@@ -1,48 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="998" height="200" viewBox="0 0 998 200">
-<title>Weekly GitHub contributions for the 12 weeks ending 12 Dec 2026</title>
-<desc>20 Sep: 29, 27 Sep: 4, 04 Oct: 0, 11 Oct: 2, 18 Oct: 4, 25 Oct: 6, 01 Nov: 4, 08 Nov: 7, 15 Nov: 3, 22 Nov: 12, 29 Nov: 0, 06 Dec: 7</desc>
+<title>Weekly GitHub contributions for the 12 weeks ending 19 Dec 2026</title>
+<desc>27 Sep: 4, 04 Oct: 0, 11 Oct: 2, 18 Oct: 4, 25 Oct: 6, 01 Nov: 4, 08 Nov: 7, 15 Nov: 3, 22 Nov: 12, 29 Nov: 0, 06 Dec: 7, 13 Dec: 40</desc>
 <defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#39d353" stop-opacity=".34"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></linearGradient></defs>
 <rect width="998" height="200" fill="#0d1117"/>
 <g font-family="monospace" font-size="16" fill="#c9d1d9">
-<text x="24" y="25">Weekly contributions</text><text x="974" y="25" text-anchor="end">12 weeks ending 12 Dec 2026</text>
+<text x="24" y="25">Weekly contributions</text><text x="974" y="25" text-anchor="end">12 weeks ending 19 Dec 2026</text>
 <path d="M48 65H950M48 110H950M48 155H950" stroke="#30363d" stroke-dasharray="3 6"/>
-<polygon points="48,155 48,51 130,141 212,155 294,148 376,141 458,133 540,141 622,130 704,144 786,112 868,155 950,130 950,155" fill="url(#a)"/>
-<polyline points="48,51 130,141 212,155 294,148 376,141 458,133 540,141 622,130 704,144 786,112 868,155 950,130" fill="none" stroke="#3fb950" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="48" cy="51" r="4" fill="#7ee787"/>
-<text x="48" y="41" fill="#dcffe4" text-anchor="middle">29</text>
-<text x="48" y="184" fill="#aab6c4" text-anchor="middle">20 Sep</text>
-<circle cx="130" cy="141" r="4" fill="#7ee787"/>
-<text x="130" y="131" fill="#dcffe4" text-anchor="middle">4</text>
-<text x="130" y="184" fill="#aab6c4" text-anchor="middle">27 Sep</text>
-<circle cx="212" cy="155" r="4" fill="#7ee787"/>
-<text x="212" y="145" fill="#dcffe4" text-anchor="middle">0</text>
-<text x="212" y="184" fill="#aab6c4" text-anchor="middle">04 Oct</text>
-<circle cx="294" cy="148" r="4" fill="#7ee787"/>
-<text x="294" y="138" fill="#dcffe4" text-anchor="middle">2</text>
-<text x="294" y="184" fill="#aab6c4" text-anchor="middle">11 Oct</text>
-<circle cx="376" cy="141" r="4" fill="#7ee787"/>
-<text x="376" y="131" fill="#dcffe4" text-anchor="middle">4</text>
-<text x="376" y="184" fill="#aab6c4" text-anchor="middle">18 Oct</text>
-<circle cx="458" cy="133" r="4" fill="#7ee787"/>
-<text x="458" y="123" fill="#dcffe4" text-anchor="middle">6</text>
-<text x="458" y="184" fill="#aab6c4" text-anchor="middle">25 Oct</text>
-<circle cx="540" cy="141" r="4" fill="#7ee787"/>
-<text x="540" y="131" fill="#dcffe4" text-anchor="middle">4</text>
-<text x="540" y="184" fill="#aab6c4" text-anchor="middle">01 Nov</text>
-<circle cx="622" cy="130" r="4" fill="#7ee787"/>
-<text x="622" y="120" fill="#dcffe4" text-anchor="middle">7</text>
-<text x="622" y="184" fill="#aab6c4" text-anchor="middle">08 Nov</text>
-<circle cx="704" cy="144" r="4" fill="#7ee787"/>
-<text x="704" y="134" fill="#dcffe4" text-anchor="middle">3</text>
-<text x="704" y="184" fill="#aab6c4" text-anchor="middle">15 Nov</text>
-<circle cx="786" cy="112" r="4" fill="#7ee787"/>
-<text x="786" y="102" fill="#dcffe4" text-anchor="middle">12</text>
-<text x="786" y="184" fill="#aab6c4" text-anchor="middle">22 Nov</text>
-<circle cx="868" cy="155" r="4" fill="#7ee787"/>
-<text x="868" y="145" fill="#dcffe4" text-anchor="middle">0</text>
-<text x="868" y="184" fill="#aab6c4" text-anchor="middle">29 Nov</text>
-<circle cx="950" cy="130" r="4" fill="#7ee787"/>
-<text x="950" y="120" fill="#dcffe4" text-anchor="middle">7</text>
-<text x="950" y="184" fill="#aab6c4" text-anchor="middle">06 Dec</text>
+<polygon points="48,155 48,144 130,155 212,150 294,144 376,139 458,144 540,136 622,147 704,123 786,155 868,136 950,47 950,155" fill="url(#a)"/>
+<polyline points="48,144 130,155 212,150 294,144 376,139 458,144 540,136 622,147 704,123 786,155 868,136 950,47" fill="none" stroke="#3fb950" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="48" cy="144" r="4" fill="#7ee787"/>
+<text x="48" y="134" fill="#dcffe4" text-anchor="middle">4</text>
+<text x="48" y="184" fill="#aab6c4" text-anchor="middle">27 Sep</text>
+<circle cx="130" cy="155" r="4" fill="#7ee787"/>
+<text x="130" y="145" fill="#dcffe4" text-anchor="middle">0</text>
+<text x="130" y="184" fill="#aab6c4" text-anchor="middle">04 Oct</text>
+<circle cx="212" cy="150" r="4" fill="#7ee787"/>
+<text x="212" y="140" fill="#dcffe4" text-anchor="middle">2</text>
+<text x="212" y="184" fill="#aab6c4" text-anchor="middle">11 Oct</text>
+<circle cx="294" cy="144" r="4" fill="#7ee787"/>
+<text x="294" y="134" fill="#dcffe4" text-anchor="middle">4</text>
+<text x="294" y="184" fill="#aab6c4" text-anchor="middle">18 Oct</text>
+<circle cx="376" cy="139" r="4" fill="#7ee787"/>
+<text x="376" y="129" fill="#dcffe4" text-anchor="middle">6</text>
+<text x="376" y="184" fill="#aab6c4" text-anchor="middle">25 Oct</text>
+<circle cx="458" cy="144" r="4" fill="#7ee787"/>
+<text x="458" y="134" fill="#dcffe4" text-anchor="middle">4</text>
+<text x="458" y="184" fill="#aab6c4" text-anchor="middle">01 Nov</text>
+<circle cx="540" cy="136" r="4" fill="#7ee787"/>
+<text x="540" y="126" fill="#dcffe4" text-anchor="middle">7</text>
+<text x="540" y="184" fill="#aab6c4" text-anchor="middle">08 Nov</text>
+<circle cx="622" cy="147" r="4" fill="#7ee787"/>
+<text x="622" y="137" fill="#dcffe4" text-anchor="middle">3</text>
+<text x="622" y="184" fill="#aab6c4" text-anchor="middle">15 Nov</text>
+<circle cx="704" cy="123" r="4" fill="#7ee787"/>
+<text x="704" y="113" fill="#dcffe4" text-anchor="middle">12</text>
+<text x="704" y="184" fill="#aab6c4" text-anchor="middle">22 Nov</text>
+<circle cx="786" cy="155" r="4" fill="#7ee787"/>
+<text x="786" y="145" fill="#dcffe4" text-anchor="middle">0</text>
+<text x="786" y="184" fill="#aab6c4" text-anchor="middle">29 Nov</text>
+<circle cx="868" cy="136" r="4" fill="#7ee787"/>
+<text x="868" y="126" fill="#dcffe4" text-anchor="middle">7</text>
+<text x="868" y="184" fill="#aab6c4" text-anchor="middle">06 Dec</text>
+<circle cx="950" cy="47" r="4" fill="#7ee787"/>
+<text x="950" y="37" fill="#dcffe4" text-anchor="middle">40</text>
+<text x="950" y="184" fill="#aab6c4" text-anchor="middle">13 Dec</text>
 </g>
 </svg>
